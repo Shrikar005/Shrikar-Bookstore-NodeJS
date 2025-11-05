@@ -1,0 +1,25 @@
+[
+  {
+    "isbn": "9780140449136",
+    "title": "The Odyssey",
+    "author": "Homer",
+    "reviews": {
+      "user1": "A timeless epic",
+      "user2": "Difficult but rewarding"
+    }
+  },
+  {
+    "isbn": "9780261103573",
+    "title": "The Lord of the Rings",
+    "author": "J.R.R. Tolkien",
+    "reviews": {
+      "user2": "A masterpiece"
+    }
+  },
+  {
+    "isbn": "9781491950296",
+    "title": "Designing Data-Intensive Applications",
+    "author": "Martin Kleppmann",
+    "reviews": {}
+  }
+]
